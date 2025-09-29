@@ -29,6 +29,7 @@ class CresignFieldParams extends Equatable {
     maintainErrorSize,
     readOnly,
     maxLines,
+    inputBorder,
   ];
 
   const CresignFieldParams({
@@ -56,6 +57,7 @@ class CresignFieldParams extends Equatable {
     this.readOnly,
     this.maxLines = 1,
     this.appFieldController,
+    this.inputBorder,
   });
 
   final double? height;
@@ -82,6 +84,7 @@ class CresignFieldParams extends Equatable {
   final bool? readOnly;
   final int maxLines;
   final CresignFieldController? appFieldController;
+  final InputBorder? inputBorder;
 
   CresignFieldParams copyWith({
     CresignFieldController? appFieldController,
@@ -108,6 +111,7 @@ class CresignFieldParams extends Equatable {
     bool? maintainErrorSize,
     bool? readOnly,
     int? maxLines,
+    InputBorder? inputBorder,
   }) {
     return CresignFieldParams(
       appFieldController: appFieldController ?? this.appFieldController,
@@ -133,6 +137,8 @@ class CresignFieldParams extends Equatable {
       validationListener: validationListener ?? this.validationListener,
       maintainErrorSize: maintainErrorSize ?? this.maintainErrorSize,
       readOnly: readOnly ?? this.readOnly,
+      maxLines: maxLines ?? this.maxLines,
+      inputBorder: inputBorder ?? this.inputBorder,
     );
   }
 }
